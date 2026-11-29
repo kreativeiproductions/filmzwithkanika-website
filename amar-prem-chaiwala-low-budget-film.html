@@ -65,19 +65,71 @@ a{color:#D9B870}a:hover{color:#F0D592}
 </style>
 <style>
 .jr-hero{padding:150px 0 40px}
-.jr-art{max-width:720px;margin:0 auto;font-size:18px;line-height:1.8;color:#CFCAC1;font-weight:300}
-.jr-art h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(28px,3vw,38px);line-height:1.15;color:#F2EEE7;margin:48px 0 14px}
-.jr-art p{margin:0 0 20px}.jr-art strong{color:#F2EEE7;font-weight:600}
-.jr-art ul{margin:0 0 22px;padding-left:20px}.jr-art li{margin:0 0 10px}
-.jr-art a{color:#D9B870}
-.jr-art blockquote{margin:36px 0;padding:6px 0 6px 24px;border-left:2px solid #D9B870;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(28px,3vw,36px);line-height:1.25;color:#F2EEE7}
 .jr-meta{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8E8A83}
 .jr-card{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;align-items:center;padding:28px 0;border-top:1px solid rgba(242,238,231,.12);text-decoration:none;color:#F2EEE7}
 .jr-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform .6s}
-.jr-card:hover img{transform:scale(1.03)}.jr-card:hover h2{color:#D9B870}
+.jr-card:hover img{transform:scale(1.03)}
+.jr-card>div{min-width:0}
+@media (max-width:760px){.jr-meta{letter-spacing:.12em}.jr-card{grid-template-columns:minmax(0,1fr);gap:16px}.jr-hero{padding-top:200px}}.jr-card:hover h2{color:#D9B870}
 .jr-card h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(28px,3vw,40px);line-height:1.1;margin:8px 0 10px;transition:color .3s}
-@media (max-width:760px){.jr-card{grid-template-columns:1fr;gap:16px}.jr-hero{padding-top:200px}}
+/* single post */
+.bp-bar{position:fixed;top:0;left:0;height:3px;width:0;background:#D9B870;z-index:70}
+.bp-head{padding:170px 0 56px;text-align:center}
+.bp-head .wrap{max-width:1080px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.bp-kicker{display:inline-flex;gap:14px;align-items:center;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#D9B870;text-decoration:none}
+.bp-kicker:before,.bp-kicker:after{content:"";width:36px;height:1px;background:rgba(217,184,112,.6)}
+.bp-title{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(46px,7.4vw,116px);line-height:.96;letter-spacing:-.01em;color:#F2EEE7}
+.bp-title em{color:#D9B870}
+.bp-stand{margin:0;max-width:760px;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(21px,2.1vw,28px);line-height:1.45;color:#CFCAC1}
+.bp-by{display:flex;align-items:center;gap:14px;font-size:13px;color:#8E8A83;letter-spacing:.04em}
+.bp-by img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:1px solid rgba(217,184,112,.5)}
+.bp-by b{color:#F2EEE7;font-weight:500}
+.bp-hero{margin:0 auto;max-width:1320px;padding:0 48px;box-sizing:border-box}
+.bp-hero img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+.bp-cap{margin:12px 0 0;font-size:13px;color:#8E8A83;font-style:italic;font-family:'Instrument Serif',Georgia,serif;font-size:16px}
+.bp-facts{max-width:1080px;margin:56px auto 0;padding:0 48px;box-sizing:border-box;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(217,184,112,.4);border-bottom:1px solid rgba(217,184,112,.4)}
+.bp-facts div{padding:26px 18px;display:flex;flex-direction:column;gap:6px;text-align:center}
+.bp-facts div+div{border-left:1px solid rgba(242,238,231,.1)}
+.bp-facts b{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(32px,3.4vw,48px);line-height:1;color:#F2EEE7}
+.bp-facts span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8E8A83}
+.bp-body{max-width:700px;margin:0 auto;padding:64px 24px 24px;font-size:19px;line-height:1.85;color:#CFCAC1;font-weight:300;counter-reset:ch}
+.bp-body p{margin:0 0 24px}
+.bp-body>p:first-of-type:first-letter{float:left;font-family:'Instrument Serif',Georgia,serif;font-size:96px;line-height:.82;padding:8px 14px 0 0;color:#D9B870}
+.bp-body strong{color:#F2EEE7;font-weight:600}
+.bp-body a{color:#D9B870;text-underline-offset:3px}
+.bp-body h2{counter-increment:ch;margin:64px 0 20px;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(32px,3.4vw,44px);line-height:1.1;color:#F2EEE7}
+.bp-body h2:before{content:attr(data-ch) " " counter(ch,decimal-leading-zero);display:block;margin-bottom:12px;font-family:'Inter Tight',sans-serif;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#D9B870}
+.bp-body ul{margin:0 0 26px;padding:0;list-style:none}
+.bp-body li{position:relative;padding:0 0 12px 26px}.bp-body li:before{content:"";position:absolute;left:0;top:.8em;width:12px;height:1px;background:#D9B870}
+.bp-body blockquote{margin:56px -12vw;padding:48px 0;border-top:1px solid rgba(217,184,112,.4);border-bottom:1px solid rgba(217,184,112,.4);text-align:center;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(34px,4.6vw,64px);line-height:1.1;color:#D9B870}
+.bp-body blockquote:before{content:"“";display:block;font-size:1.6em;line-height:.6;color:rgba(217,184,112,.5)}
+.bp-fig{margin:48px -10vw;display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.bp-fig img{width:100%;display:block;object-fit:cover}
+.bp-fig.tall{margin:40px 0 40px -14vw;float:left;width:min(46%,380px);margin-right:36px}
+.bp-fig.tall img{aspect-ratio:2/3}
+.bp-fig figcaption{margin-top:12px;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:16px;line-height:1.4;color:#8E8A83}
+.bp-body h2,.bp-body blockquote,.bp-watch,.bp-author{clear:both}
+.bp-watch{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:28px;align-items:center;margin:56px 0 0;padding:20px;border:1px solid rgba(217,184,112,.35);text-decoration:none;color:#F2EEE7;transition:background .3s}
+.bp-watch:hover{background:#141413}
+.bp-watch img{width:150px;aspect-ratio:2/3;object-fit:cover;display:block}
+.bp-watch small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#D9B870;margin-bottom:8px}
+.bp-watch span{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(28px,3vw,40px);line-height:1.05}
+.bp-watch i{width:72px;height:72px;border-radius:50%;background:#D9B870;display:flex;align-items:center;justify-content:center;transition:transform .3s}
+.bp-watch:hover i{transform:scale(1.08)}
+.bp-watch i:after{content:"";margin-left:5px;border-left:20px solid #0B0B0A;border-top:12px solid transparent;border-bottom:12px solid transparent}
+@media (max-width:600px){.bp-watch{grid-template-columns:90px minmax(0,1fr);gap:18px}.bp-watch img{width:90px}.bp-watch i{display:none}}
+.bp-author{display:grid;grid-template-columns:96px minmax(0,1fr);gap:24px;align-items:center;margin:56px 0 0;padding:32px;background:#141413;border-top:2px solid #D9B870}
+.bp-author img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 15%}
+.bp-author p{margin:0;font-size:16px;line-height:1.65}
+.bp-next{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:stretch;text-decoration:none;color:#F2EEE7;background:#141413}
+.bp-next img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+.bp-next div{padding:40px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.bp-next h3{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(30px,3.2vw,46px);line-height:1.05;transition:color .3s}
+.bp-next:hover h3{color:#D9B870}
+@media (max-width:900px){.bp-body blockquote{margin:44px 0}.bp-fig{margin:36px 0}.bp-fig.tall{float:none;width:100%;margin:36px 0}.bp-next{grid-template-columns:1fr}}
+@media (max-width:760px){.bp-head{padding-top:210px}.bp-hero{padding:0 20px}.bp-hero img{aspect-ratio:4/3}.bp-facts{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 20px}.bp-facts div:nth-child(3){border-left:0}.bp-facts div:nth-child(n+3){border-top:1px solid rgba(242,238,231,.1)}.bp-body{font-size:18px}.bp-author{grid-template-columns:64px minmax(0,1fr);padding:22px}.bp-author img{width:64px;height:64px}}
 </style>
+<script>addEventListener('scroll',function(){var b=document.querySelector('.bp-bar'),a=document.querySelector('.bp-body');if(!b||!a)return;var r=a.getBoundingClientRect(),t=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));b.style.width=(t*100)+'%';},{passive:true});</script>
 </head>
 <body>
 <div class="root">
@@ -92,14 +144,16 @@ a{color:#D9B870}a:hover{color:#F0D592}
 </div>
 </header>
 <main>
-<section class="jr-hero"><div class="wrap" style="max-width:900px;display:flex;flex-direction:column;gap:22px">
-<a href="journal.html" class="jr-meta" style="text-decoration:none;color:#D9B870">← Journal · Behind the film</a>
-<h1 class="serif" style="margin:0;font-size:clamp(42px,5.6vw,76px);line-height:1.02;font-weight:400">How I Made Amar Prem Chaiwala on a ₹40,000 Budget</h1>
-<p class="jr-meta" style="margin:0">By Kanika Bansal · 29 November 2026 · 5 min read</p>
-</div></section>
-<div class="wrap" style="max-width:1000px;padding-bottom:36px"><img src="assets/amarprem-poster.jpg" alt="Amar Prem Chaiwala, a Hindi comedy short film by Kanika Bansal" style="width:100%;aspect-ratio:16/8;object-fit:cover;display:block"></div>
-<article class="wrap jr-art" style="padding-bottom:40px">
-<p style="font-size:21px;line-height:1.7;color:#F2EEE7">People ask me the same question all the time: “Kanika, I want to start making films, but my budget is very small. What do I do?” My answer is always the same. Budget is not your biggest problem. Planning is.</p>
+<div class="bp-bar" aria-hidden="true"></div>
+<header class="bp-head"><div class="wrap">
+<a class="bp-kicker" href="journal.html">Behind the film</a>
+<h1 class="bp-title">How I made <em>Amar Prem Chaiwala</em> on a ₹40,000 budget</h1>
+<p class="bp-stand">People ask me the same question all the time: “Kanika, I want to start making films, but my budget is very small. What do I do?” My answer is always the same. Budget is not your biggest problem. Planning is.</p>
+<div class="bp-by"><img src="assets/portrait-color.jpg" alt="Kanika Bansal"><span><b>Kanika Bansal</b> · 29 November 2026 · 5 min read</span></div>
+</div></header>
+<figure class="bp-hero" style="margin:0 auto"><img src="assets/blog-amarprem.jpg" alt="Amar Prem Chaiwala, a Hindi comedy short film by Kanika Bansal"><figcaption class="bp-cap">Amar Prem Chaiwala: a comedy shot in two days, with almost no budget.</figcaption></figure>
+<div class="bp-facts"><div><b>₹40,000</b><span>Total budget</span></div><div><b>2 days</b><span>To shoot</span></div><div><b>~90%</b><span>Theatre actors</span></div><div><b>5 jobs</b><span>Done by me</span></div></div>
+<article class="bp-body" data-ch="Chapter">
 
 <p>Budget matters. I won’t pretend it doesn’t. But planning matters more, and my film <a href="work.html">Amar Prem Chaiwala</a> is the film that taught me this. We had no big producer and no star cast, and we finished the entire shoot in two days. I still believe a film isn’t made on set. It is made in pre-production.</p>
 
@@ -108,12 +162,14 @@ a{color:#D9B870}a:hover{color:#F0D592}
 
 <h2>Why I cast theatre actors</h2>
 <p>Almost 90% of the actors in my early films came from theatre. Not because they were cheaper. I never judge an actor by their fee. What matters to me is talent, discipline and a willingness to learn.</p>
+<figure class="bp-fig tall"><img loading="lazy" src="assets/amarprem-poster.jpg" alt="Amar Prem Chaiwala poster"><figcaption>Writing, direction, editing, music and dubbing: I did all five myself.</figcaption></figure>
 <p>I have watched a lot of theatre, and one thing always stays with me: an hour and a half of live performance with no cut and no retake. Not a single emotion can be faked. Theatre teaches you to observe, to feel a character, to work as a team, and above all, discipline. If you are serious about acting, do theatre at least once, even for six months. The confidence it gives you in front of a camera is on another level.</p>
 <p>Today I work with actors from many backgrounds. Where they trained doesn’t matter to me. Their professionalism, honesty and dedication do.</p>
 
 <h2>The actors made the comedy funnier</h2>
 <p>Amar Prem Chaiwala is a comedy, and honestly, comedy was not my strongest genre as a writer. The story was clear in my head. The visuals and the direction were clear. But the magic in the dialogue owes a lot to my actors. I wrote the lines, and on set they improvised small things around them.</p>
 <p>More than once I was standing behind the monitor laughing, thinking, “I didn’t write that. That’s even funnier.” That’s when I understood that a great actor doesn’t just perform a script. They lift it.</p>
+<figure class="bp-fig"><img loading="lazy" src="assets/blog-amarprem-bts.jpg" alt="Behind the scenes of Amar Prem Chaiwala"><figcaption>Behind the scenes on Amar Prem Chaiwala. Some of the funniest lines were never in the script.</figcaption></figure>
 
 <h2>Pre-production is my superpower</h2>
 <p>Before a shoot I plan almost everything: shot division, call sheets, props, costumes, actor timings, location timings, camera setup and backup plans. Many people arrive on set and then decide what to do. I work the other way round. On set I only execute, because the decisions are already made. That is the only reason we finished in two days. The more organised the shoot, the more the budget takes care of itself.</p>
@@ -124,19 +180,16 @@ a{color:#D9B870}a:hover{color:#F0D592}
 <h2>So what did it cost?</h2>
 <p>The total budget of Amar Prem Chaiwala was about <strong>₹40,000</strong>. That’s it.</p>
 <p>The number matters less than how it was possible. I handled many of the creative departments myself: I wrote it, directed it, edited it, made the background music and recorded the dubbing on a small setup at home. At the time I thought the audio was fine. Only when I made my next films did I realise how much audio quality matters. That mistake made me a better filmmaker.</p>
+<figure class="bp-fig"><img loading="lazy" src="assets/blog-yehh.jpg" alt="Yehh Ehsaas, the film after Amar Prem Chaiwala"><figcaption>Yehh Ehsaas, my next film, was dubbed in a proper studio. The difference was night and day.</figcaption></figure>
 <blockquote>I didn’t save money. I invested my skills.</blockquote>
 <p>If I had paid someone for the writing, the editing, the music and a dubbing studio, this film could never have been made on that budget. So if you’re new, my one suggestion is this: don’t chase budget, chase skills. Learn writing. Learn editing. Understand sound. Make your pre-production strong. And build a good team. Your skills are your biggest investment, and the more skills you have, the more creative freedom you get.</p>
 <p>Keep making stories, not excuses.</p>
-<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:36px"><a class="btn btn-gold" href="https://www.youtube.com/watch?v=LC3RSw7Tj8Q">Watch Amar Prem Chaiwala</a><a class="btn btn-line" href="contact.html">Let’s create</a></div>
-<p style="margin-top:36px;font-size:15px;color:#8E8A83">Kanika Bansal is a writer-director from Mohali, Punjab, with 23+ years in production. Her film 21 Ghante won Best Short Film at the Nawada International Film Festival 2025. <a href="journey.html">Read her journey →</a></p>
+<a class="bp-watch" href="https://www.youtube.com/watch?v=LC3RSw7Tj8Q"><img loading="lazy" src="assets/amarprem-poster.jpg" alt="Amar Prem Chaiwala"><div><small>Watch the full film · Hindi comedy · 28 min</small><span>Amar Prem Chaiwala</span></div><i aria-hidden="true"></i></a>
+<div class="bp-author"><img loading="lazy" src="assets/portrait-color.jpg" alt="Kanika Bansal"><p><strong>Kanika Bansal</strong> is a writer-director from Mohali, Punjab, with 23+ years in production. Her film 21 Ghante won Best Short Film at the Nawada International Film Festival 2025. <a href="journey.html">Read her journey →</a></p></div>
 </article>
-<section style="padding:40px 0 80px"><div class="wrap" style="max-width:1000px">
-<p class="eyebrow" style="margin:0 0 8px">Keep reading</p>
-<a class="jr-card" href="learn-filmmaking-without-film-school.html"><img loading="lazy" src="assets/21ghante-hq.jpg" alt="21 Ghante, award-winning Hindi short film by self-taught director Kanika Bansal">
-<div><span class="jr-meta">Filmmaking lessons · 7 min read</span><h2>How to Learn Filmmaking Without Film School: 5 Practical Ways</h2>
-<p style="margin:0;font-size:16px;line-height:1.65;color:#9C978F;font-weight:300">Self-taught director Kanika Bansal, who has made 10 films since 2019, shares five practical ways to learn filmmaking without film school, plus a 30-day challenge.</p></div></a><a class="jr-card" href="lessons-after-making-10-films.html"><img loading="lazy" src="assets/lysm-poster.jpg" alt="Love U So Much, the first film by director Kanika Bansal">
-<div><span class="jr-meta">Filmmaking lessons · 8 min read</span><h2>15 Lessons I Learned After Making 10 Films</h2>
-<p style="margin:0;font-size:16px;line-height:1.65;color:#9C978F;font-weight:300">Real mistakes and real lessons from ten films: why audio beats camera, why planning saves more than money, and why nobody hands you your first film. By Kanika Bansal.</p></div></a>
+<section style="padding:64px 0 96px"><div class="wrap" style="max-width:1080px">
+<p class="eyebrow" style="margin:0 0 18px">Read next</p>
+<a class="bp-next" href="learn-filmmaking-without-film-school.html"><img loading="lazy" src="assets/blog-21ghante-teaser.jpg" alt="21 Ghante, award-winning Hindi short film by self-taught director Kanika Bansal"><div><span class="jr-meta">Filmmaking lessons · 7 min read</span><h3>How to Learn Filmmaking Without Film School: 5 Practical Ways</h3><p style="margin:0;color:#9C978F;font-size:16px;line-height:1.6">Self-taught director Kanika Bansal, who has made 10 films since 2019, shares five practical ways to learn filmmaking without film school, plus a 30-day challenge.</p></div></a>
 </div></section></main>
 <footer class="ftr" style="padding: 56px 0 40px; border-top: 1px solid rgba(242,238,231,.08)">
 <div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px; color: #8E8A83">

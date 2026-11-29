@@ -65,19 +65,71 @@ a{color:#D9B870}a:hover{color:#F0D592}
 </style>
 <style>
 .jr-hero{padding:150px 0 40px}
-.jr-art{max-width:720px;margin:0 auto;font-size:18px;line-height:1.8;color:#CFCAC1;font-weight:300}
-.jr-art h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(28px,3vw,38px);line-height:1.15;color:#F2EEE7;margin:48px 0 14px}
-.jr-art p{margin:0 0 20px}.jr-art strong{color:#F2EEE7;font-weight:600}
-.jr-art ul{margin:0 0 22px;padding-left:20px}.jr-art li{margin:0 0 10px}
-.jr-art a{color:#D9B870}
-.jr-art blockquote{margin:36px 0;padding:6px 0 6px 24px;border-left:2px solid #D9B870;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(28px,3vw,36px);line-height:1.25;color:#F2EEE7}
 .jr-meta{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8E8A83}
 .jr-card{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;align-items:center;padding:28px 0;border-top:1px solid rgba(242,238,231,.12);text-decoration:none;color:#F2EEE7}
 .jr-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform .6s}
-.jr-card:hover img{transform:scale(1.03)}.jr-card:hover h2{color:#D9B870}
+.jr-card:hover img{transform:scale(1.03)}
+.jr-card>div{min-width:0}
+@media (max-width:760px){.jr-meta{letter-spacing:.12em}.jr-card{grid-template-columns:minmax(0,1fr);gap:16px}.jr-hero{padding-top:200px}}.jr-card:hover h2{color:#D9B870}
 .jr-card h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(28px,3vw,40px);line-height:1.1;margin:8px 0 10px;transition:color .3s}
-@media (max-width:760px){.jr-card{grid-template-columns:1fr;gap:16px}.jr-hero{padding-top:200px}}
+/* single post */
+.bp-bar{position:fixed;top:0;left:0;height:3px;width:0;background:#D9B870;z-index:70}
+.bp-head{padding:170px 0 56px;text-align:center}
+.bp-head .wrap{max-width:1080px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.bp-kicker{display:inline-flex;gap:14px;align-items:center;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#D9B870;text-decoration:none}
+.bp-kicker:before,.bp-kicker:after{content:"";width:36px;height:1px;background:rgba(217,184,112,.6)}
+.bp-title{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(46px,7.4vw,116px);line-height:.96;letter-spacing:-.01em;color:#F2EEE7}
+.bp-title em{color:#D9B870}
+.bp-stand{margin:0;max-width:760px;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(21px,2.1vw,28px);line-height:1.45;color:#CFCAC1}
+.bp-by{display:flex;align-items:center;gap:14px;font-size:13px;color:#8E8A83;letter-spacing:.04em}
+.bp-by img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:1px solid rgba(217,184,112,.5)}
+.bp-by b{color:#F2EEE7;font-weight:500}
+.bp-hero{margin:0 auto;max-width:1320px;padding:0 48px;box-sizing:border-box}
+.bp-hero img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+.bp-cap{margin:12px 0 0;font-size:13px;color:#8E8A83;font-style:italic;font-family:'Instrument Serif',Georgia,serif;font-size:16px}
+.bp-facts{max-width:1080px;margin:56px auto 0;padding:0 48px;box-sizing:border-box;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(217,184,112,.4);border-bottom:1px solid rgba(217,184,112,.4)}
+.bp-facts div{padding:26px 18px;display:flex;flex-direction:column;gap:6px;text-align:center}
+.bp-facts div+div{border-left:1px solid rgba(242,238,231,.1)}
+.bp-facts b{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(32px,3.4vw,48px);line-height:1;color:#F2EEE7}
+.bp-facts span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8E8A83}
+.bp-body{max-width:700px;margin:0 auto;padding:64px 24px 24px;font-size:19px;line-height:1.85;color:#CFCAC1;font-weight:300;counter-reset:ch}
+.bp-body p{margin:0 0 24px}
+.bp-body>p:first-of-type:first-letter{float:left;font-family:'Instrument Serif',Georgia,serif;font-size:96px;line-height:.82;padding:8px 14px 0 0;color:#D9B870}
+.bp-body strong{color:#F2EEE7;font-weight:600}
+.bp-body a{color:#D9B870;text-underline-offset:3px}
+.bp-body h2{counter-increment:ch;margin:64px 0 20px;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(32px,3.4vw,44px);line-height:1.1;color:#F2EEE7}
+.bp-body h2:before{content:attr(data-ch) " " counter(ch,decimal-leading-zero);display:block;margin-bottom:12px;font-family:'Inter Tight',sans-serif;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#D9B870}
+.bp-body ul{margin:0 0 26px;padding:0;list-style:none}
+.bp-body li{position:relative;padding:0 0 12px 26px}.bp-body li:before{content:"";position:absolute;left:0;top:.8em;width:12px;height:1px;background:#D9B870}
+.bp-body blockquote{margin:56px -12vw;padding:48px 0;border-top:1px solid rgba(217,184,112,.4);border-bottom:1px solid rgba(217,184,112,.4);text-align:center;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(34px,4.6vw,64px);line-height:1.1;color:#D9B870}
+.bp-body blockquote:before{content:"“";display:block;font-size:1.6em;line-height:.6;color:rgba(217,184,112,.5)}
+.bp-fig{margin:48px -10vw;display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.bp-fig img{width:100%;display:block;object-fit:cover}
+.bp-fig.tall{margin:40px 0 40px -14vw;float:left;width:min(46%,380px);margin-right:36px}
+.bp-fig.tall img{aspect-ratio:2/3}
+.bp-fig figcaption{margin-top:12px;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:16px;line-height:1.4;color:#8E8A83}
+.bp-body h2,.bp-body blockquote,.bp-watch,.bp-author{clear:both}
+.bp-watch{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:28px;align-items:center;margin:56px 0 0;padding:20px;border:1px solid rgba(217,184,112,.35);text-decoration:none;color:#F2EEE7;transition:background .3s}
+.bp-watch:hover{background:#141413}
+.bp-watch img{width:150px;aspect-ratio:2/3;object-fit:cover;display:block}
+.bp-watch small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#D9B870;margin-bottom:8px}
+.bp-watch span{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(28px,3vw,40px);line-height:1.05}
+.bp-watch i{width:72px;height:72px;border-radius:50%;background:#D9B870;display:flex;align-items:center;justify-content:center;transition:transform .3s}
+.bp-watch:hover i{transform:scale(1.08)}
+.bp-watch i:after{content:"";margin-left:5px;border-left:20px solid #0B0B0A;border-top:12px solid transparent;border-bottom:12px solid transparent}
+@media (max-width:600px){.bp-watch{grid-template-columns:90px minmax(0,1fr);gap:18px}.bp-watch img{width:90px}.bp-watch i{display:none}}
+.bp-author{display:grid;grid-template-columns:96px minmax(0,1fr);gap:24px;align-items:center;margin:56px 0 0;padding:32px;background:#141413;border-top:2px solid #D9B870}
+.bp-author img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 15%}
+.bp-author p{margin:0;font-size:16px;line-height:1.65}
+.bp-next{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:stretch;text-decoration:none;color:#F2EEE7;background:#141413}
+.bp-next img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+.bp-next div{padding:40px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.bp-next h3{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(30px,3.2vw,46px);line-height:1.05;transition:color .3s}
+.bp-next:hover h3{color:#D9B870}
+@media (max-width:900px){.bp-body blockquote{margin:44px 0}.bp-fig{margin:36px 0}.bp-fig.tall{float:none;width:100%;margin:36px 0}.bp-next{grid-template-columns:1fr}}
+@media (max-width:760px){.bp-head{padding-top:210px}.bp-hero{padding:0 20px}.bp-hero img{aspect-ratio:4/3}.bp-facts{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 20px}.bp-facts div:nth-child(3){border-left:0}.bp-facts div:nth-child(n+3){border-top:1px solid rgba(242,238,231,.1)}.bp-body{font-size:18px}.bp-author{grid-template-columns:64px minmax(0,1fr);padding:22px}.bp-author img{width:64px;height:64px}}
 </style>
+<script>addEventListener('scroll',function(){var b=document.querySelector('.bp-bar'),a=document.querySelector('.bp-body');if(!b||!a)return;var r=a.getBoundingClientRect(),t=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));b.style.width=(t*100)+'%';},{passive:true});</script>
 </head>
 <body>
 <div class="root">
@@ -92,70 +144,70 @@ a{color:#D9B870}a:hover{color:#F0D592}
 </div>
 </header>
 <main>
-<section class="jr-hero"><div class="wrap" style="max-width:900px;display:flex;flex-direction:column;gap:22px">
-<a href="journal.html" class="jr-meta" style="text-decoration:none;color:#D9B870">← Journal · Filmmaking lessons</a>
-<h1 class="serif" style="margin:0;font-size:clamp(42px,5.6vw,76px);line-height:1.02;font-weight:400">15 Lessons I Learned After Making 10 Films</h1>
-<p class="jr-meta" style="margin:0">By Kanika Bansal · 29 November 2026 · 8 min read</p>
-</div></section>
-<div class="wrap" style="max-width:1000px;padding-bottom:36px"><img src="assets/lysm-poster.jpg" alt="Love U So Much, the first film by director Kanika Bansal" style="width:100%;aspect-ratio:16/8;object-fit:cover;display:block"></div>
-<article class="wrap jr-art" style="padding-bottom:40px">
-<p style="font-size:21px;line-height:1.7;color:#F2EEE7">In 2019, when I made my first film, I had no idea that one day I would have finished ten. There was just a dream of telling stories. Looking back, filmmaking taught me much more than making films. It taught me patience, leadership, how to accept failure, and to believe in myself. These are the lessons no film school taught me. My own films did.</p>
+<div class="bp-bar" aria-hidden="true"></div>
+<header class="bp-head"><div class="wrap">
+<a class="bp-kicker" href="journal.html">Filmmaking lessons</a>
+<h1 class="bp-title">15 lessons I learned after making <em>10 films</em></h1>
+<p class="bp-stand">In 2019, when I made my first film, I had no idea that one day I would have finished ten. There was just a dream of telling stories. Looking back, filmmaking taught me much more than making films. It taught me patience, leadership, how to accept failure, and to believe in myself. These are the lessons no film school taught me. My own films did.</p>
+<div class="bp-by"><img src="assets/portrait-color.jpg" alt="Kanika Bansal"><span><b>Kanika Bansal</b> · 29 November 2026 · 8 min read</span></div>
+</div></header>
+<figure class="bp-hero" style="margin:0 auto"><img src="assets/blog-lysm.jpg" alt="Love U So Much, the first film by director Kanika Bansal"><figcaption class="bp-cap">Love U So Much, my first film. I had no experience, only the belief that I could do it.</figcaption></figure>
+<div class="bp-facts"><div><b>2019</b><span>First film</span></div><div><b>10</b><span>Films made</span></div><div><b>15</b><span>Lessons</span></div><div><b>2025</b><span>Best Short Film</span></div></div>
+<article class="bp-body" data-ch="Lesson">
 
-<h2>1. Your first film doesn’t need to change the world</h2>
+<h2>Your first film doesn’t need to change the world</h2>
 <p>Many people never make their first film because they think it has to be a masterpiece. If you are even 50% ready, act. Confidence comes from action. I never imagined people would like my first film, <a href="work.html">Love U So Much</a>. I had no experience, only the belief that I could do it. Don’t expect perfection from your first film. See it as the first step.</p>
 
-<h2>2. Story will always be bigger than budget</h2>
+<h2>Story will always be bigger than budget</h2>
 <p>Audiences aren’t impressed by cameras. They connect with emotions. An average camera can work with a great story, but the most expensive camera in the world can’t make a boring story interesting. The biggest investment in a film is the script.</p>
 
-<h2>3. Every film teaches you something new</h2>
+<h2>Every film teaches you something new</h2>
 <p>None of my films gave me only a result. Each gave me a lesson. One improved my writing, one taught me to direct actors, one taught me patience, one taught me production. Some taught me to accept failure. So I don’t call any of my films a failure. If a film made me a better filmmaker, it was a success.</p>
 
-<h2>4. Good audio changed the way I make films</h2>
+<h2>Good audio changed the way I make films</h2>
 <p>I dubbed Amar Prem Chaiwala on a system at home and thought the audio was fine. For my next film, Yehh Ehsaas, the dubbing was done in a proper recording studio, and when I watched the final film the difference was night and day. Poor sound pulls the audience out of the story, however good the visuals are. Since then I don’t compromise on audio, even on a tight budget. Upgrade your camera later. Improve your audio first.</p>
 
-<h2>5. Planning saves more than money</h2>
+<figure class="bp-fig"><img loading="lazy" src="assets/blog-yehh-bts.jpg" alt="Behind the scenes of Yehh Ehsaas"><figcaption>Behind the scenes on Yehh Ehsaas, the first film I dubbed in a proper studio.</figcaption></figure>
+<h2>Planning saves more than money</h2>
 <p>I used to think shooting was the most exciting part. Slowly I understood that a good shoot is the result of good planning. The clearer the script, the shot list and the schedule, the smoother the shoot and the less stress. Solving problems on set always costs more than planning for them.</p>
 
-<h2>6. Every problem on set has a solution</h2>
+<h2>Every problem on set has a solution</h2>
 <p>A shoot never goes exactly to plan. An actor is late, the weather changes, a location falls through, something technical breaks. I used to panic. Now I know staying calm is part of the director’s job, because the team follows the director’s energy. I think about the solution first, not the problem.</p>
 
-<h2>7. Don’t wait for the perfect budget</h2>
+<h2>Don’t wait for the perfect budget</h2>
 <p>Budget matters, but don’t make it your reason not to start. People are making amazing reels and short films on mobile phones today. If you have a good story, sincere execution and a hunger to learn, start today. The hardest part of filmmaking isn’t making the film. It’s the first step. Creativity is always bigger than resources.</p>
 
-<h2>8. Editing is where the film is rewritten</h2>
+<h2>Editing is where the film is rewritten</h2>
 <p>I understood editing before I started directing, so on set I already knew which shot would follow which. I don’t take unnecessary long shots, because I know how the timeline will flow. Sometimes a scene that feels amazing on set doesn’t work in the edit, and sometimes a single reaction shot or a two-second pause changes the emotion of a whole scene. A film is written twice: once in the script and once on the edit timeline. Even if you don’t edit yourself, understand editing.</p>
 
-<h2>9. Comparison is the fastest way to kill creativity</h2>
+<h2>Comparison is the fastest way to kill creativity</h2>
 <p>Every day social media shows someone’s film going viral, someone’s award, someone’s OTT deal. I felt it too, until I realised I was comparing someone else’s chapter 20 with my chapter 5. Every filmmaker’s timing is different. If you must compare, compare yourself with who you were yesterday.</p>
 
-<h2>10. Success is not one big moment</h2>
+<h2>Success is not one big moment</h2>
 <p>People will say there’s no scope in films, or ask why you’re bothering, and sometimes those people are close to you. If you listen to every opinion, you will never tell your story. I used to think one big break would change everything. After ten films I understand success is a process: one script, one better scene, one better performance, one stronger edit, one more finished film. It was being built a little every day.</p>
 
-<h2>11. Your network can change your career</h2>
+<h2>Your network can change your career</h2>
 <p>Being talented isn’t enough. Filmmaking is collaborative, and people like working with people they trust. Talent matters a lot, but so do professionalism, communication and relationships. Don’t only focus on becoming a better filmmaker. Become a better teammate. Opportunities come from your portfolio, and sometimes from people’s trust.</p>
 
-<h2>12. Not everyone will understand a good story at first</h2>
+<h2>Not everyone will understand a good story at first</h2>
 <p>People will say the concept won’t work, there’s no audience for it, it isn’t commercial. You may start doubting it yourself. The most dangerous moment for a filmmaker is giving up their conviction. Listen to good feedback, but don’t change your story only because someone said it won’t work. Nobody knows for certain which film will connect. If I had waited for approval, I might never have made my films.</p>
 
-<h2>13. Nobody will hand you your first film</h2>
+<h2>Nobody will hand you your first film</h2>
 <p>Getting a first big project as a new director is harder than ever, not only because of talent but because of risk. When crores are invested, people trust directors with a track record. You can still become a director, but probably nobody will gift you your first film. You will have to make it yourself. I could have waited for a producer to give me a chance. Deciding to start on my own was the turning point of my journey.</p>
 
-<h2>14. There is no formula for a hit film</h2>
+<h2>There is no formula for a hit film</h2>
 <p>If there were a formula, every big production house would only make hits. Every successful filmmaker has had failures. The difference is they don’t stop: they analyse, learn, reinvent and stand up again. Audiences don’t connect with copies. They connect with honesty and originality. With every film I tried something new: a different camera, long one-take scenes, a new approach to editing. If you keep doing the same thing, you stay the same.</p>
 
-<h2>15. Filmmaking is lifelong learning</h2>
+<figure class="bp-fig"><img loading="lazy" src="assets/blog-destiny.jpg" alt="Destiny, a Hindi short film by Kanika Bansal"><figcaption>Destiny, where I experimented with long one-take shots.</figcaption></figure>
+<h2>Filmmaking is lifelong learning</h2>
 <p>After every film I think I’ve learned a lot, and then the next one starts and I realise how much is left. Maybe that’s why I love it. So don’t wait for the perfect camera, the perfect budget or the perfect team. Write one good story. Shoot it. Make mistakes. Learn from them. Then make the next film. No great filmmaker became great with one film.</p>
 <blockquote>Stories aren’t only written. They are lived.</blockquote>
-<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:36px"><a class="btn btn-gold" href="https://www.youtube.com/watch?v=dgSkNCKgNLc">Watch Love U So Much</a><a class="btn btn-line" href="contact.html">Let’s create</a></div>
-<p style="margin-top:36px;font-size:15px;color:#8E8A83">Kanika Bansal is a writer-director from Mohali, Punjab, with 23+ years in production. Her film 21 Ghante won Best Short Film at the Nawada International Film Festival 2025. <a href="journey.html">Read her journey →</a></p>
+<a class="bp-watch" href="https://www.youtube.com/watch?v=dgSkNCKgNLc"><img loading="lazy" src="assets/lysm-poster.jpg" alt="Love U So Much"><div><small>Watch my first film · Hindi love thriller · 18 min</small><span>Love U So Much</span></div><i aria-hidden="true"></i></a>
+<div class="bp-author"><img loading="lazy" src="assets/portrait-color.jpg" alt="Kanika Bansal"><p><strong>Kanika Bansal</strong> is a writer-director from Mohali, Punjab, with 23+ years in production. Her film 21 Ghante won Best Short Film at the Nawada International Film Festival 2025. <a href="journey.html">Read her journey →</a></p></div>
 </article>
-<section style="padding:40px 0 80px"><div class="wrap" style="max-width:1000px">
-<p class="eyebrow" style="margin:0 0 8px">Keep reading</p>
-<a class="jr-card" href="amar-prem-chaiwala-low-budget-film.html"><img loading="lazy" src="assets/amarprem-poster.jpg" alt="Amar Prem Chaiwala, a Hindi comedy short film by Kanika Bansal">
-<div><span class="jr-meta">Behind the film · 5 min read</span><h2>How I Made Amar Prem Chaiwala on a ₹40,000 Budget</h2>
-<p style="margin:0;font-size:16px;line-height:1.65;color:#9C978F;font-weight:300">Two shooting days, theatre actors and ₹40,000. Director Kanika Bansal on how planning, not money, made her comedy short film Amar Prem Chaiwala possible.</p></div></a><a class="jr-card" href="learn-filmmaking-without-film-school.html"><img loading="lazy" src="assets/21ghante-hq.jpg" alt="21 Ghante, award-winning Hindi short film by self-taught director Kanika Bansal">
-<div><span class="jr-meta">Filmmaking lessons · 7 min read</span><h2>How to Learn Filmmaking Without Film School: 5 Practical Ways</h2>
-<p style="margin:0;font-size:16px;line-height:1.65;color:#9C978F;font-weight:300">Self-taught director Kanika Bansal, who has made 10 films since 2019, shares five practical ways to learn filmmaking without film school, plus a 30-day challenge.</p></div></a>
+<section style="padding:64px 0 96px"><div class="wrap" style="max-width:1080px">
+<p class="eyebrow" style="margin:0 0 18px">Read next</p>
+<a class="bp-next" href="amar-prem-chaiwala-low-budget-film.html"><img loading="lazy" src="assets/blog-amarprem.jpg" alt="Amar Prem Chaiwala, a Hindi comedy short film by Kanika Bansal"><div><span class="jr-meta">Behind the film · 5 min read</span><h3>How I Made Amar Prem Chaiwala on a ₹40,000 Budget</h3><p style="margin:0;color:#9C978F;font-size:16px;line-height:1.6">Two shooting days, theatre actors and ₹40,000. Director Kanika Bansal on how planning, not money, made her comedy short film Amar Prem Chaiwala possible.</p></div></a>
 </div></section></main>
 <footer class="ftr" style="padding: 56px 0 40px; border-top: 1px solid rgba(242,238,231,.08)">
 <div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px; color: #8E8A83">
